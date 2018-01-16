@@ -1,1 +1,1 @@
-Welcome to the Mr.Timeisup wiki!
+用于记录并提醒所购食品、物品、虚拟服务等的有效期限。
