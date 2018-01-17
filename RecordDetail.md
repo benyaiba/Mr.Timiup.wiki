@@ -1,6 +1,6 @@
 详细信息
 1. 名称 name  NAME(TextView)
-1. 生产日 production_date PRODUCTION_DATE (TextView)
+1. 生产日 product_date PRODUCT_DATE (TextView)
 1. 到期日 end_date  END_DATE (TextView)
 1. 购买日期 buy_date    BUY_DATE (TextView)
 1. 创建日期 create_time CREATE_TIME (TextView)
